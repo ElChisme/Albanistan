@@ -1,0 +1,102 @@
+{
+  "WBUI2": {
+    "settings": {
+      "openbutton": 0,
+      "hideicon": false,
+      "hideiconafter": 60,
+      "iconurl": "https://www.flagcolorcodes.com/data/Flag-of-Kurdistan.png",
+      "disableicontext": false,
+      "iconposition": 3,
+      "icontextcolor": 0,
+      "openonstart": true,
+      "openonstartonlynewplayers": false,
+      "updateinterval": 12
+    },
+    "tabs": [
+      {
+        "layout": 1,
+        "buttontext": "Willkommen",
+        "imageurl": "https://weltflagge.de/wp-content/uploads/2023/01/albanien_fahne_flagge_4.jpg",
+        "content": [
+          {
+            "title": "Kurdish Power",
+            "text": "<TextStyle.Yellow>Kurdish Power</>\n<TextStyle.Green>Langzeit PvE Community • No Wipes • Modded Experience</>\n\nWillkommen auf <TextStyle.Yellow>Kurdish Power</> – einem langfristigen <TextStyle.LightBlue>ARK Survival Ascended</> Server für Spieler, die entspannt aufbauen, züchten, erkunden und gemeinsam etwas aufbauen wollen.\n\n<TextStyle.Orange>Unser Fokus:</>\n• langfristige Welt ohne Wipes\n• entspannte, faire PvE-Atmosphäre\n• aktive Community mit Mitspracherecht\n• mehr Spielspaß durch sinnvolle QoL-Anpassungen\n\n<TextStyle.LightBlue>Hier geht es nicht um Chaos und Stress, sondern um Fortschritt, Community und ein Servergefühl, das bleibt.</>"
+          }
+        ]
+      },
+      {
+        "layout": 1,
+        "buttontext": "Über uns",
+        "imageurl": "https://weltflagge.de/wp-content/uploads/2023/01/albanien_fahne_flagge_4.jpg",
+        "content": [
+          {
+            "title": "Unsere Community",
+            "text": "<TextStyle.Yellow>Was Kurdish Power ausmacht</>\nKurdish Power ist kein beliebiger Server, sondern eine Community, die auf <TextStyle.Green>Beständigkeit</>, <TextStyle.Green>Respekt</> und <TextStyle.Green>gemeinsames Spielerlebnis</> setzt.\n\n<TextStyle.LightBlue>Unser Stil</>\nAktuell spielen wir bewusst <TextStyle.Green>casual und entspannt</>.\nWer Zeit in Basebau, Zucht, Bosse, Abenteuer und Fortschritt investieren will, soll das ohne unnötigen Frust tun können.\n\n<TextStyle.Orange>Mitbestimmung statt Admin-Willkür</>\n• Vorschläge aus der Community sind ausdrücklich erwünscht\n• Änderungen an Mods, Regeln oder Events werden offen besprochen\n• Ziel ist ein fairer, starker und langfristiger Server für alle"
+          }
+        ]
+      },
+      {
+        "layout": 1,
+        "buttontext": "Server Infos",
+        "imageurl": "https://weltflagge.de/wp-content/uploads/2023/01/albanien_fahne_flagge_4.jpg",
+        "content": [
+          {
+            "title": "Server Details",
+            "text": "<TextStyle.LightBlue>Aktuelle Map</>\n• <TextStyle.Yellow>Valguero</>\n\n<TextStyle.LightBlue>Server Typ</>\n• Modded PvE\n• Langzeitserver ohne Wipes\n• Fokus auf Community, Komfort und Progress\n\n<TextStyle.LightBlue>Was dich erwartet</>\n• angenehme QoL-Mods\n• schnelleres Züchten und Brüten\n• entspannter, aber nicht völlig übertriebener Progress\n• Raum für Solospieler und Gruppen\n\n<TextStyle.Orange>Hinweis:</> Support, News, Updates und Änderungen laufen zentral über unseren Discord."
+          }
+        ]
+      },
+      {
+        "layout": 1,
+        "buttontext": "Raten",
+        "imageurl": "https://weltflagge.de/wp-content/uploads/2023/01/albanien_fahne_flagge_4.jpg",
+        "content": [
+          {
+            "title": "Server Rates",
+            "text": "<TextStyle.Orange>Progress & Farming</>\n• Taming: <TextStyle.Yellow>8x</>\n• Harvest: <TextStyle.Yellow>2.5x</>\n• Loot Quality: <TextStyle.Yellow>3.5x</>\n• Stacksize: <TextStyle.Yellow>2x</>\n\n<TextStyle.Orange>Breeding</>\n• Baby Growth: <TextStyle.Yellow>42x</>\n• Egg Hatch: <TextStyle.Yellow>60x</>\n• Mating Interval: <TextStyle.Yellow>sehr kurz</>\n\n<TextStyle.Orange>Tag & Nacht</>\n• Tag: <TextStyle.Green>ca. 45 Minuten</>\n• Nacht: <TextStyle.Green>ca. 25 Minuten</>\n\n<TextStyle.LightBlue>Ziel:</> weniger Warten, weniger Grind, mehr echtes Gameplay."
+          }
+        ]
+      },
+      {
+        "layout": 1,
+        "buttontext": "Regeln",
+        "imageurl": "https://weltflagge.de/wp-content/uploads/2023/01/albanien_fahne_flagge_4.jpg",
+        "content": [
+          {
+            "title": "Regeln",
+            "text": "<TextStyle.Red>1) Respektvoll bleiben</>\nKein Toxic-Chat, keine Beleidigungen, keine Diskriminierung.\n\n<TextStyle.Red>2) Fair spielen</>\nKein Cheaten, keine Exploits, kein Duping.\n\n<TextStyle.Red>3) PvE bedeutet Rücksicht</>\nKein mutwilliges Blockieren, Zerstören oder Sabotieren anderer Spieler.\n\n<TextStyle.Red>4) Bugs melden statt ausnutzen</>\nWenn etwas kaputt oder unfair ist, bitte direkt melden.\n\n<TextStyle.LightBlue>Unser Ziel:</> eine starke Community mit fairer Atmosphäre und langfristigem Spielspaß."
+          }
+        ]
+      },
+      {
+        "layout": 1,
+        "buttontext": "Events",
+        "imageurl": "https://weltflagge.de/wp-content/uploads/2023/01/albanien_fahne_flagge_4.jpg",
+        "content": [
+          {
+            "title": "Events & Aktionen",
+            "text": "<TextStyle.Violet>Geplante Community-Aktionen</>\n• gemeinsame Bossruns\n• Bau-Events und Base-Showcases\n• Dino- und Breed-Challenges\n• Themenwochen und saisonale Specials\n\n<TextStyle.Orange>Deine Ideen sind willkommen</>\nWenn du Wünsche oder Vorschläge hast, poste sie im Discord.\n\n<TextStyle.LightBlue>Ziel:</> mehr Abwechslung, mehr Community, mehr Gründe gemeinsam zu spielen."
+          }
+        ]
+      },
+      {
+        "layout": 1,
+        "buttontext": "Discord",
+        "imageurl": "https://weltflagge.de/wp-content/uploads/2023/01/albanien_fahne_flagge_4.jpg",
+        "content": [
+          {
+            "title": "Discord Zentrale",
+            "text": "<TextStyle.Green>Discord ist unser Community-Hub</>\n\nDort findest du:\n• Support bei Problemen oder Fragen\n• News, Änderungen und Server-Updates\n• Abstimmungen zu Regeln, Mods und Features\n• Eventplanung und Community-Austausch\n\n<TextStyle.Yellow>Wenn du auf dem Laufenden bleiben willst, tritt unbedingt dem Discord bei.</>"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "text": "➡ Discord beitreten",
+        "url": "https://discord.gg/GrqQc4y95r"
+      }
+    ],
+    "version": 2
+  }
+}
